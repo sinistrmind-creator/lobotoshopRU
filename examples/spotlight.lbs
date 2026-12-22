@@ -1,0 +1,10 @@
+new 1600x900 bg=#1a1a2e
+open "photo.png" fit=cover name=Photo
+layer new "Dim"
+fill #000000cc
+sel-ellipse at=center w=50% h=60% feather=40
+delete
+sel-none
+layer new "Title"
+text "Spotlight" at=bottom x=center y=(ch-160) size=96 color=white bold=on
+stroke 3 #00000099

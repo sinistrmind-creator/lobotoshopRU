@@ -1,0 +1,11 @@
+set cols = 8
+set size = 120
+new 1000x1000 bg=#14141c
+layer new "Dots"
+repeat 64 i
+  circle (((i%cols)+1)*size) ((floor(i/cols)+1)*size-20) (20+(i%5)*5) #ffd24a
+end
+hue 40
+layer new "Ring"
+ellipse at=center w=700 h=700 stroke=#ffffff width=6
+rotate 15

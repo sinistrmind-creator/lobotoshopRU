@@ -1,0 +1,14 @@
+new 1080x1080 bg=#0f1020
+layer new "Glow"
+gradient #7b2ff7 #0f1020 type=radial
+opacity 70%
+layer new "Card"
+rect at=center w=80% h=45% #ffffff14 stroke=#ffffff55 width=2 radius=40
+layer new "Title"
+text "Летняя\nраспродажа" at=center size=130 color=white align=center bold=on
+shadow dx=0 dy=10 blur=24 color=#000000aa
+@Title
+layer new "Badge"
+circle 940 140 70 #ffd24a
+text "-50%" x=875 y=105 size=64 color=#0f1020
+export out/post.png
