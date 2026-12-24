@@ -2,6 +2,9 @@
 
 Лёгкий растровый редактор на Rust (`eframe/egui` + `image` + `imageproc`) с тёмным минималистичным интерфейсом, который **управляется текстовыми командами из веб-нейросетей — без API-ключей**.
 
+ # CREDITS
+ used brushes from photocraft 
+ https://github.com/storytold/photocraft
  # Идея
 
 1. Отправьте нейросети (ChatGPT, Claude, Gemini, Grok, Deepseek, ...) ссылку на [`COMMANDS.md`](COMMANDS.md) этого репозитория и опишите задачу: «сделай обложку 1920×1080 с градиентом и заголовком».
