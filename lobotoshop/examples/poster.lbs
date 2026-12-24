@@ -1,0 +1,29 @@
+# Постер: градиентный фон, фигуры, текст, тень, цветокоррекция
+set W = 1200
+set H = 800
+new $W $H bg=#101820
+layer new "Sky"
+gradient #ff7a18 #1b1464 angle=90
+layer-new Sun 400x400
+circle 200 200 150 #ffd24a
+blur 12
+move center y=120
+blend screen
+# звёзды в цикле
+layer new Stars
+repeat 40 k
+  circle ((k*97)%1200) ((k*53)%450) (1+k%3) white
+end
+layer new Hills
+polygon 0,800 0,560 300,480 650,600 950,500 1200,580 1200,800 color=#0b1d26
+text "LOBOTOSHOP" at=center y=(ch*0.62) size=110 color=white bold=on outline=3 outline_color=#00000088
+text "Привет, мир!" at=center y=(ch*0.62+130) size=36 color=#ffd24a
+layer new Frame
+rect 40 40 (cw-80) (ch-80) stroke=#ffffff width=4 radius=24
+@Hills
+vignette 40
+info
+export out/poster.png
+export out/poster.jpg quality=85
+export out/poster.webp scale=50%
+save out/poster.lobo.json
