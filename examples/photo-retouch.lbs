@@ -1,0 +1,12 @@
+new 1600x1000 bg=black
+open "photo.png" fit=cover name=Photo
+contrast 15
+saturation 20
+temperature 15
+vignette 35
+layer new "Frame"
+rect 0 0 cw ch stroke=white width=12
+text "© Lobotoshop" at=bottom-right x=(cw-300) y=(ch-70) size=32 color=#ffffffcc
+@Photo
+sharpen 80 1.2
+export out/photo.jpg quality=88
